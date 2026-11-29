@@ -6,8 +6,7 @@ Built by Team **Zaynix** for the Scaler × Flow *Build for Bharat* hackathon, Ro
 Theme: **Public infrastructure and civic services**.
 
 - **Live demo:** https://civicladder.onrender.com  *(free hosting: the first load can take up to a minute, and demo data resets on restart)*
-- **Demo video:** https://YOUR-YOUTUBE-LINK
-
+- **Demo video:** https://youtu.be/5k_CIdSEviU?si=65rLypwrMyRd7Ao3
 ---
 
 ## The problem
